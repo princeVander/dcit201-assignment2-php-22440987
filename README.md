@@ -49,29 +49,29 @@ php q2-inheritance/index.php
 ### Output
 
 ```
-[paste later]
+
 ```
 
 ### Why SmartPhone can use $this->name but not $this->sku
 
-[your answer]
+
 
 ### Error when overriding getSku() in FoodItem
 
 ```
-[paste the error]
+
 ```
 
-[explain the error]
+
 
 ## Question 3: Polymorphism
 
-[same layout]
+
 
 ## Question 4: Abstraction
 
-[same layout]
+
 
 ## AI statement
 
-[which AI tools you used and how]
+I used Claude AI to better understand instructions and detect bugs in code
