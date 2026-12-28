@@ -47,4 +47,21 @@ public function getName(): string
     $this->scores[$courseCode] = $score;
     return true;
 }
+
+public function getScore(string $courseCode): ?float
+{
+return $this->scores[$courseCode] ?? null;
+    }
+    public function getCourseCount(): int
+    {
+    return count($this->scores);
+        }
+        public function getAverage(): float
+        {
+        if (count($this->scores) === 0) {
+        return 0.0;
+         }
+ return round(array_sum($this->scores) / count($this->scores), 2);
+     }
+                            
 }
