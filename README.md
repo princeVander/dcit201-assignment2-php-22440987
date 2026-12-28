@@ -111,7 +111,40 @@ PHP Fatal error:  Cannot override final method Product::getSku() in /workspaces/
 
 
 ## Question 4: Abstraction
+### How to run
 
+```
+
+php q4-abstraction/index.php
+
+```
+
+### Output
+
+```
+
+Extension: csv
+studentId,name,score
+22440987,Prince Kyei Baffour,85
+22440988,Ama Mensah,92
+Total records: 2 | Generated on 2026-12-27
+
+Extension: md
+studentId       |  name.                 |score
+|---|---|---|
+22440987        |Prince Kyei Baffour     |85
+22440988        | Ama Mensah             | 92
+Total records: 2| Generated on 2026-12-27|
+
+Caught error: Cannot instantiate abstract class ReportExporter
+
+```
+
+### Why ReportExporter is an abstract class while Exportable is an interface
+```
+ReportExporter` is an abstract class because it provides shared state (`$title`, 
+$date`), uses the `Timestampable` trait, shares common code (`export()`, `formatFooter()`), and forces subclasses to implement formatting methods. `Exportable` is an interface because it only defines a contract (`export()`, `getFileExtension()`) without state or implementation.
+```
 
 
 ## AI statement
