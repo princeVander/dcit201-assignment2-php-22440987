@@ -39,4 +39,5 @@ return $this->formatFooter(0);
   $lines[] = $this->formatFooter(count($rows));
  return implode("\n", $lines);
   }
-    }
+
+}
