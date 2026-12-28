@@ -77,7 +77,37 @@ PHP Fatal error:  Cannot override final method Product::getSku() in /workspaces/
 
 
 ## Question 3: Polymorphism
+ 
+ ### How to run
 
+ ```
+
+ php q3-polymorphism/index.php
+
+ ```
+
+ ### Output
+
+ ```
+
+ Amount: GHS 100.00 | Method: Mobile Money (MTN) | Fee: GHS 1.00 | Total: GHS 101.00
+ Amount: GHS 100.00 | Method: Card ending 3456 | Fee: GHS 2.50 | Total: GHS 102.50
+ Amount: GHS 100.00 | Method: Cash | Fee: GHS 0.00 | Total: GHS 100.00
+ Amount: GHS 100.00 | Method: Bank Transfer (GCB Bank) | Fee: GHS 3.50 | Total: GHS 103.50
+ Caught invalid phone: Phone number must be 10 digits starting with 0
+
+ ```
+
+ ### How checkout() handles all payment types without checking their class
+
+ `checkout()` accepts any `PaymentMethod` interface object. Each class implements `getName()` and `getFee()` differently, so PHP calls the actual object's method at run time.
+ ```
+
+ ```markdown
+ ### Why Network is a backed enum
+
+ `Network` is a backed enum with string values so each case is restricted to valid network names while still providing a string value via `$network->value`.
+ ```
 
 
 ## Question 4: Abstraction
