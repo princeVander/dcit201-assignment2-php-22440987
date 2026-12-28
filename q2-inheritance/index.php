@@ -31,5 +31,4 @@ require_once __DIR__. '/SmartPhone.php';
  echo "Parent class of ElectronicItem: " . get_parent_class('ElectronicItem') . "\n";
 
 
- j
  
